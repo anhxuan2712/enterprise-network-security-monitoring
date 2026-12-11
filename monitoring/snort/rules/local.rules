@@ -1,2 +1,4 @@
 alert icmp any any -> $HOME_NET any (msg:"IDS - Phat hien ICMP Ping"; sid:1000001; rev:1;)
-alert tcp any any -> any 22 (msg:"IDS - Phat hien ket noi SSH"; sid:1000002; rev:1;)
+alert tcp any any -> $HOME_NET 22 (msg:"IDS - Phat hien ket noi SSH"; sid:1000002; rev:1;)
+alert tcp any any -> $HOME_NET 22 (msg:"IDS - Canh bao SSH Brute-force"; detection_filter:track by_src, count 5, seconds 60; sid:1000003; rev:1;)
+alert tcp any any -> $HOME_NET any (msg:"IDS - Phat hien Nmap SYN Port Scan"; flags:S; detection_filter:track by_src, count 15, seconds 5; sid:1000004; rev:1;)

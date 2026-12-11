@@ -21,7 +21,7 @@
 
 -- HOME_NET and EXTERNAL_NET must be set now
 -- setup the network addresses you are protecting
-HOME_NET = '192.168.53.0/24'
+HOME_NET = '[10.10.10.0/24,10.10.20.0/24,10.10.30.0/24,192.168.181.0/24,192.168.53.0/24]'
 
 -- set up the external network addresses.
 -- (leave as "any" in most situations)
@@ -255,6 +255,11 @@ rate_filter =
 --alert_sfsocket = { }
 --alert_syslog = { }
 --unified2 = { }
+alert_json =
+{
+    file = true,
+    fields = 'timestamp proto src_ap dst_ap rule action msg',
+}
 
 -- packet logging
 -- you can enable with defaults from the command line with -L <log_type>
