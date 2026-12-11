@@ -1,0 +1,14 @@
+# OS junk files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Microsoft Office temporary lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Temporary / log files
+*.tmp
+*.bak
+*.log

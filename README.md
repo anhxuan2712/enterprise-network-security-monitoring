@@ -16,46 +16,50 @@ Hệ thống thư mục của đề tài đã được chuẩn hóa khoa học t
 
 ```text
 Computer Network Safety Analysis and Design/
-├── README.md                            # Tài liệu kiến trúc tổng thể (Single Source of Truth)
-├── docs/                                # Báo cáo, đề cương và hồ sơ đặc tả kỹ thuật
-│   ├── project-charter.png              # Ảnh chụp đề cương và yêu cầu từ giảng viên
-│   ├── specs/                           # Hồ sơ phân tích phần cứng và quy hoạch IP/VLAN
-│   │   ├── bang-quy-hoach-ip-vlan.docx  # Bảng quy hoạch IP tĩnh, động & 30 VLAN
-│   │   ├── thiet-ke-thiet-bi-tung-phong.md # Bảng bố trí thiết bị chi tiết 26 phòng ban
-│   │   └── phan-tich-phan-cung-ha-tang.md  # BoM phần cứng (Cisco, FortiGate, Dell)
-│   └── reports/                         # Báo cáo tiến độ các giai đoạn (nộp giảng viên)
-│       ├── bao-cao-giai-doan-3.docx     # Báo cáo Word GĐ 3 (IP, Syslog, Port Security)
-│       ├── phase-3-summary.md           # Tóm tắt kỹ thuật GĐ 3
-│       ├── bao-cao-giai-doan-4-wazuh.docx # Báo cáo Word GĐ 4 (Wazuh SIEM, Telegram)
-│       ├── phase-4-summary.md           # Tóm tắt kỹ thuật GĐ 4
-│       ├── bao-cao-giai-doan-5-pentest.docx # Báo cáo Word GĐ 5 (Diễn tập tấn công)
-│       └── phase-5-summary.md           # Tóm tắt chi tiết 5 kịch bản diễn tập GĐ 5
+├── README.md                                  # Tài liệu kiến trúc tổng thể (Single Source of Truth)
+├── .gitignore                                 # Loại trừ file rác hệ thống & file khóa tạm Word
+├── docs/                                      # Báo cáo, đề cương và hồ sơ đặc tả kỹ thuật
+│   ├── README.md                              # Chỉ mục tài liệu & báo cáo
+│   ├── project-charter.png                    # Ảnh chụp đề cương và yêu cầu từ giảng viên
+│   ├── specs/                                 # Hồ sơ phân tích phần cứng, IP/VLAN & cấu hình thiết bị
+│   │   ├── bang-quy-hoach-ip-vlan.docx        # Bảng quy hoạch IP tĩnh, động & 30 VLAN
+│   │   ├── cau-hinh-thiet-bi-packet-tracer.docx # Cấu hình thiết bị mạng Packet Tracer
+│   │   ├── thiet-ke-thiet-bi-tung-phong.md    # Bảng bố trí thiết bị chi tiết 26 phòng ban
+│   │   └── phan-tich-phan-cung-ha-tang.md     # BoM phần cứng (Cisco, FortiGate, Dell)
+│   └── reports/                               # Báo cáo tiến độ & báo cáo tổng hợp nộp giảng viên
+│       ├── Bao_cao_tong_hop_trien_khai_va_kiem_thu_NOC_SOC.docx  # Báo cáo tổng hợp NOC + SOC hoàn chỉnh (kèm 24 ảnh thực nghiệm)
+│       ├── bao-cao-giai-doan-3.docx           # Báo cáo Word GĐ 3 (IP, Syslog, Port Security)
+│       ├── phase-3-summary.md                 # Tóm tắt kỹ thuật GĐ 3
+│       ├── bao-cao-giai-doan-4-wazuh.docx     # Báo cáo Word GĐ 4 (Wazuh SIEM, Telegram)
+│       ├── phase-4-summary.md                 # Tóm tắt kỹ thuật GĐ 4
+│       ├── bao-cao-giai-doan-5-pentest.docx   # Báo cáo Word GĐ 5 (Diễn tập tấn công)
+│       ├── phase-5-summary.md                 # Tóm tắt chi tiết 5 kịch bản diễn tập GĐ 5
+│       └── weekly/                            # Báo cáo tiến độ hàng tuần (Tuần 1 – Tuần 9)
 │
-├── simulations/                         # Các sơ đồ mô phỏng hệ thống mạng (Packet Tracer & EVE-NG/GNS3)
-│   ├── README.md                        # Hướng dẫn mở và kiểm thử sơ đồ mạng
-│   ├── eve-ng-gns3-topology.png         # Sơ đồ topo lab thực nghiệm EVE-NG / GNS3 (Router1, ASAv, Sw0/1/2, Cloud VM)
-│   ├── phase-1-2-topology.pkt           # Sơ đồ topo thiết kế ban đầu (Packet Tracer)
-│   └── phase-3-configured-security.pkt  # Sơ đồ hoàn thiện cấu hình IP, Syslog & Port Security (Packet Tracer)
+├── simulations/                               # Sơ đồ mô phỏng mạng (Cisco CML & Packet Tracer)
+│   ├── README.md                              # Hướng dẫn mở và kiểm thử sơ đồ mạng
+│   ├── eve-ng-gns3-topology.png               # Sơ đồ topo lab thực nghiệm CML (Router1, ASAv, Sw0/1/2, Cloud VM)
+│   ├── phase-1-2-topology.pkt                 # Sơ đồ topo thiết kế ban đầu (Packet Tracer)
+│   └── phase-3-configured-security.pkt        # Sơ đồ hoàn thiện cấu hình IP, Syslog & Port Security (Packet Tracer)
 │
-├── blueprints/                          # Bản vẽ thiết kế mặt bằng kỹ thuật & Rack U
-│   ├── README.md                        # Hướng dẫn xem bản vẽ tương tác
-│   ├── index.html                       # Trình xem tương tác 26 phòng ban (Tòa A & B)
-│   └── floorplans-archive.pdf.bz2       # File nén bản vẽ CAD/PDF từng phòng
+├── blueprints/                                # Bản vẽ thiết kế mặt bằng kỹ thuật & Rack U
+│   ├── README.md                              # Hướng dẫn xem bản vẽ tương tác
+│   ├── index.html                             # Trình xem tương tác 26 phòng ban (Tòa A & B)
+│   └── floorplans-archive.pdf.bz2             # File nén bản vẽ CAD/PDF từng phòng
 │
-├── monitoring/                          # Cấu hình hệ thống giám sát & quản lý nhật ký
-│   ├── README.md                        # Hướng dẫn cấu hình SIEM, Syslog và Telegram
-│   ├── wazuh/                           # Cấu hình máy chủ Wazuh SIEM
-│   │   └── ossec.conf                   # Cấu hình Wazuh Manager & Syslog listener UDP 514
-│   └── alerts/                          # Tích hợp tự động hóa cảnh báo
-│       └── custom-telegram.py           # Script webhook cảnh báo tức thời qua Telegram Bot
+├── monitoring/                                # Cấu hình hệ thống giám sát kép NOC & SOC
+│   ├── README.md                              # Hướng dẫn cấu hình NOC (SNMP) và SOC (Wazuh + Telegram)
+│   ├── snmp/                                  # Phân hệ NOC (SNMP Exporter, Prometheus, Grafana 11)
+│   │   ├── auths.yml                          # Chuỗi SNMPv2c & OID Cisco CPU/RAM/ASAv (max_repetitions: 5)
+│   │   ├── prometheus.yml                     # Cấu hình scrape 4 thiết bị Cisco (10.10.10.1 – .4)
+│   │   └── grafana-dashboard.json             # Dashboard JSON Grafana 11 (UP/DOWN, CPU, RAM, Traffic, Ports)
+│   ├── wazuh/                                 # Phân hệ SOC (Wazuh SIEM v4.14.9)
+│   │   └── ossec.conf                         # Cấu hình Wazuh Manager, Syslog & Telegram Integration (đã ẩn token)
+│   └── alerts/                                # Tự động hóa cảnh báo thời gian thực
+│       └── custom-telegram.py                 # Script Python đẩy cảnh báo khẩn cấp tới Telegram Bot
 │
-├── security-testing/                    # Kịch bản kiểm thử, diễn tập tấn công & nghiệm thu
-│   └── README.md                        # Hướng dẫn chạy 5 kịch bản pentest trên Kali Linux
-│
-└── archive/                             # Lưu trữ các bản nháp / phiên bản cũ (an toàn dữ liệu)
-    ├── index-v1.html
-    ├── ban-thiet-ke-he-thong-v1.pkt
-    └── phase-1-2-readme-raw.md
+└── security-testing/                          # Kịch bản kiểm thử, diễn tập tấn công & nghiệm thu
+    └── README.md                              # Hướng dẫn chạy kịch bản pentest & kiểm thử nghiệm thu
 ```
 
 ---
@@ -811,21 +815,6 @@ interface Vlan10
 | **TC-04** | **Đăng nhập sai Windows liên tiếp (Logon Failure)** | Wazuh Agent đã chạy trên Windows Client `192.168.21.50` | Nhập sai mật khẩu Windows 5 lần liên tiếp trong 60 giây | Windows Event Viewer ghi nhận 5 Event ID 4625; Wazuh kích hoạt Custom Rule ID `100102` | Ảnh màn hình khóa Windows & Ảnh Dashboard Wazuh ghi nhận chuỗi Event ID 4625 | Tuấn Anh |
 | **TC-05** | **Vi phạm An ninh cổng mạng (Port Security Violation)** | Cổng Switch Access đã bật `switchport port-security` | Rút cáp PC cắm vào máy tính lạ mang địa chỉ MAC thứ 2 | `show port-security interface Fa0/1` hiển thị Violation Count = 1; Switch sinh log `%PORT_SECURITY-2-PSECURE_VIOLATION` | Ảnh cấu hình Port Security & Ảnh log vi phạm trên console Switch gửi về Rsyslog | Minh Trí |
 | **TC-06** | **Kiểm tra Đồng bộ Thời gian Mạng (NTP Offset)** | Server Linux `.10` chạy dịch vụ Chrony NTP, Switch trỏ `ntp server 192.168.10.10` | Chạy lệnh kiểm tra đồng bộ trên Core Switch và Linux Client | Lệnh `show ntp status` và `show ntp associations` trên Switch; lệnh `chronyc tracking` trên Linux | Ảnh chụp `show ntp status` hiển thị `Clock is synchronized` (Độ lệch Offset < 10ms) | Phúc Vượng |
-| **TC-07** | **Nghiệm thu Luồng Giám sát Wazuh Agent & Dashboard SOC** | Wazuh Server `.40` mở cổng 1514/1515, Agent đã cài | Chạy `systemctl status wazuh-agent`, chỉnh sửa file `/etc/shadow` để test FIM | Giao diện Wazuh Dashboard hiển thị Agent `Active`; mục Integrity Monitoring bắt sự kiện sửa file | Ảnh chụp giao diện tổng quan Wazuh Security Events Dashboard và FIM Alert | Anh Xuân |
-
-
-
-
-### 4.6 Kịch bản Kiểm thử & Nghiệm thu Thực nghiệm Lab (Test Cases)
-
-| Mã TC | Tên Kịch Bản Thử Nghiệm | Điều Kiện Tiên Quyết | Thao Tác Thực Hiện | Bằng Chứng Nghiệm Thu (Lệnh Show / Log / Alert) | Ảnh Chụp Báo Cáo Cần Có | Người Phụ Trách |
-| :---: | :--- | :--- | :--- | :--- | :--- | :---: |
-| **TC-01** | **Chặn truy cập trái phép Guest/User vào Database** | Đã gán `ACL_GUEST_IN` trên SVI 100 và `ACL_USER_IN` trên SVI 21 | Từ máy Guest (`172.16.100.x`) hoặc User ping/telnet cổng 5432 của DB `192.168.10.30` | Lệnh `show ip access-lists` hiển thị match count tăng; log console `%SEC-6-IPACCESSLOGP` | Ảnh màn hình Command Prompt báo Request Timed Out & Ảnh log ACL Drop trên Switch | Minh Trí |
-| **TC-02** | **Dò quét cổng (Nmap Port Scan) & Bắn Bot Telegram** | Kali Linux (`192.168.21.100`), Core Switch đẩy Syslog về `.50` | Từ Kali chạy `nmap -sS -p 1-100 192.168.10.30` quét cổng Database | Log `%SEC-6-IPACCESSLOGP` sinh ra liên tục; `/var/ossec/logs/alerts/alerts.log` kích hoạt Rule 100100 | Ảnh terminal Kali chạy Nmap & Ảnh tin nhắn cảnh báo Rule 100100 trên Telegram | Thành Đạt |
-| **TC-03** | **Tấn công dò quét mật khẩu SSH máy chủ Linux** | Wazuh Agent đã chạy trên Server Linux `192.168.10.20` | Từ Kali chạy `hydra -l root -P pass.txt ssh://192.168.10.20` | File `/var/log/auth.log` ghi nhận `Failed password`; Wazuh kích hoạt Rule ID `5712` (Level 10) | Ảnh Hydra chạy brute-force & Ảnh thông báo cảnh báo SSH Brute-force trên Telegram | Thành Đạt |
-| **TC-04** | **Đăng nhập sai Windows liên tiếp (Logon Failure)** | Wazuh Agent đã chạy trên Windows Client `192.168.21.50` | Nhập sai mật khẩu Windows 5 lần liên tiếp trong 60 giây | Windows Event Viewer ghi nhận 5 Event ID 4625; Wazuh kích hoạt Custom Rule ID `100102` | Ảnh màn hình khóa Windows & Ảnh Dashboard Wazuh ghi nhận chuỗi Event ID 4625 | Tuấn Anh |
-| **TC-05** | **Vi phạm An ninh cổng mạng (Port Security Violation)** | Cổng Switch Access đã bật `switchport port-security` | Rút cáp PC cắm vào máy tính lạ mang địa chỉ MAC thứ 2 | `show port-security interface Fa0/1` hiển thị Violation Count = 1; Switch sinh log PSECUREVIOLATION | Ảnh cấu hình Port Security & Ảnh log vi phạm trên console Switch gửi về Rsyslog | Minh Trí |
-| **TC-06** | **Kiểm tra Đồng bộ Thời gian Mạng (NTP Offset)** | Server Linux `.10` chạy dịch vụ NTP, Switch trỏ `ntp server` | Chạy lệnh kiểm tra đồng bộ trên Core Switch và Linux Client | Lệnh `show ntp status` và `show ntp associations` trên Switch; lệnh `chronyc tracking` trên Linux | Ảnh chụp `show ntp status` hiển thị `Clock is synchronized` (Độ lệch Offset < 10ms) | Phúc Vượng |
 | **TC-07** | **Nghiệm thu Luồng Giám sát Wazuh Agent & Dashboard SOC** | Wazuh Server `.40` mở cổng 1514/1515, Agent đã cài | Chạy `systemctl status wazuh-agent`, chỉnh sửa file `/etc/shadow` để test FIM | Giao diện Wazuh Dashboard hiển thị Agent `Active`; mục Integrity Monitoring bắt sự kiện sửa file | Ảnh chụp giao diện tổng quan Wazuh Security Events Dashboard và FIM Alert | Anh Xuân |
 
 ---

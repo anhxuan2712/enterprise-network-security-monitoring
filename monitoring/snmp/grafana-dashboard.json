@@ -1,0 +1,83 @@
+{
+  "title": "TechCorp NOC - Cisco Network Monitoring (SNMP)",
+  "timezone": "browser",
+  "refresh": "15s",
+  "schemaVersion": 39,
+  "panels": [
+    {
+      "id": 1,
+      "type": "stat",
+      "title": "Trang thai Thiet bi (UP / DOWN)",
+      "gridPos": { "x": 0, "y": 0, "w": 24, "h": 4 },
+      "targets": [
+        { "expr": "up{job=~\"cisco-asa|cisco-switches\"}", "legendFormat": "{{instance}} ({{job}})" }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "mappings": [
+            { "type": "value", "options": { "1": { "text": "UP", "color": "green" }, "0": { "text": "DOWN", "color": "red" } } }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Cisco CPU Utilization (%)",
+      "gridPos": { "x": 0, "y": 4, "w": 12, "h": 8 },
+      "targets": [
+        { "expr": "cpmCPUTotal1minRev", "legendFormat": "{{instance}} (CPU {{cpmCPUTotalIndex}})" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "percent", "min": 0, "max": 100 } }
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Cisco RAM Utilization (%)",
+      "gridPos": { "x": 12, "y": 4, "w": 12, "h": 8 },
+      "targets": [
+        { "expr": "(ciscoMemoryPoolUsed / (ciscoMemoryPoolUsed + ciscoMemoryPoolFree)) * 100", "legendFormat": "{{instance}} (Pool {{ciscoMemoryPoolType}})" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "percent", "min": 0, "max": 100 } }
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Luu luong mang In / Out (Bps)",
+      "gridPos": { "x": 0, "y": 12, "w": 12, "h": 8 },
+      "targets": [
+        { "expr": "rate(ifInOctets[1m])", "legendFormat": "IN {{instance}} - {{ifDescr}}" },
+        { "expr": "rate(ifOutOctets[1m])", "legendFormat": "OUT {{instance}} - {{ifDescr}}" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "Bps" } }
+    },
+    {
+      "id": 5,
+      "type": "table",
+      "title": "Trang thai Cong mang (1=UP, 2=DOWN)",
+      "gridPos": { "x": 12, "y": 12, "w": 12, "h": 8 },
+      "targets": [
+        { "expr": "ifOperStatus", "instant": true, "format": "table" }
+      ],
+      "transformations": [
+        { "id": "organize", "options": { "excludeByName": { "Time": true, "__name__": true, "ifIndex": true, "job": true }, "renameByName": { "instance": "Thiet bi", "ifDescr": "Cong mang", "Value": "Trang thai" } } }
+      ],
+      "fieldConfig": {
+        "overrides": [
+          {
+            "matcher": { "id": "byName", "options": "Trang thai" },
+            "properties": [
+              {
+                "id": "mappings",
+                "value": [
+                  { "type": "value", "options": { "1": { "text": "UP", "color": "green" }, "2": { "text": "DOWN", "color": "red" } } }
+                ]
+              },
+              { "id": "custom.cellOptions", "value": { "type": "color-background" } }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
