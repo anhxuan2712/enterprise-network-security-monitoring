@@ -8,7 +8,7 @@ Thư mục lưu trữ các sơ đồ thiết kế và file mô phỏng hệ th�
 
 Mô hình thực nghiệm lab kết nối giữa các thiết bị mạng ảo hóa chuyên nghiệp (Cisco Router, Cisco ASAv, Cisco IOL Switches) và cụm máy ảo giám sát an toàn thông tin (Wazuh SIEM, Linux Services, Windows Client, Kali Linux Pentest).
 
-![Sơ đồ Topo Lab EVE-NG / GNS3](eve-ng-gns3-topology.png)
+![Sơ đồ Topo Lab CML](cml-topology.png)
 
 ### 📌 Cấu trúc liên kết & Luồng dữ liệu (Topology Flow):
 
@@ -47,20 +47,10 @@ Mô hình thực nghiệm lab kết nối giữa các thiết bị mạng ảo h
 
 ---
 
-## 📂 2. Danh mục tệp mô phỏng Cisco Packet Tracer
+## 📂 2. File mô phỏng Cisco Packet Tracer (Bản hoàn thiện cuối cùng)
 
-1. **`phase-1-2-topology.pkt`**:
-   - **Giai đoạn:** Giai đoạn 1 & 2 (Khảo sát & Thiết kế logic sơ bộ).
-   - **Nội dung:** Sơ đồ kết nối phân cấp Collapsed-Core, các tủ mạng phân phối tầng IDF, phòng Server MDF A-202 và các switch truy cập tại 26 phòng ban.
-
-2. **`phase-3-configured-security.pkt`**:
-   - **Giai đoạn:** Giai đoạn 3 (Cấu hình bảo mật & Dịch vụ an ninh).
-   - **Nội dung cấu hình:**
-     - Quy hoạch IP quản trị trên **VLAN 2** (`192.168.2.0/24`).
-     - Cấu hình gửi Syslog tập trung về máy chủ **`192.168.10.50`** (Server Farm).
-     - Triển khai **Port Security** (Sticky MAC, vi phạm `shutdown`/`restrict`) trên các cổng Access.
-     - Cấu hình phòng chống tấn công ARP Spoofing (Dynamic ARP Inspection) và DHCP Snooping.
-     - 4 Extended ACLs kiểm soát luồng giao tiếp giữa các phân vùng (Security Zones).
+- **`techcorp-enterprise.pkt`**:
+  - Sơ đồ hoàn chỉnh kiến trúc mạng doanh nghiệp TechCorp (Collapsed-Core, 30 VLANs, quy hoạch IP quản trị VLAN 2, Syslog tập trung, Port Security, DHCP Snooping và các chính sách bảo mật tầng 2/3/4).
 
 ---
 

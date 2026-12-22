@@ -26,21 +26,14 @@ Computer Network Safety Analysis and Design/
 │   │   ├── cau-hinh-thiet-bi-packet-tracer.docx # Cấu hình thiết bị mạng Packet Tracer
 │   │   ├── thiet-ke-thiet-bi-tung-phong.md    # Bảng bố trí thiết bị chi tiết 26 phòng ban
 │   │   └── phan-tich-phan-cung-ha-tang.md     # BoM phần cứng (Cisco, FortiGate, Dell)
-│   └── reports/                               # Báo cáo tiến độ & báo cáo tổng hợp nộp giảng viên
-│       ├── Bao_cao_tong_hop_trien_khai_va_kiem_thu_NOC_SOC.docx  # Báo cáo tổng hợp NOC + SOC hoàn chỉnh (kèm 24 ảnh thực nghiệm)
-│       ├── bao-cao-giai-doan-3.docx           # Báo cáo Word GĐ 3 (IP, Syslog, Port Security)
-│       ├── phase-3-summary.md                 # Tóm tắt kỹ thuật GĐ 3
-│       ├── bao-cao-giai-doan-4-wazuh.docx     # Báo cáo Word GĐ 4 (Wazuh SIEM, Telegram)
-│       ├── phase-4-summary.md                 # Tóm tắt kỹ thuật GĐ 4
-│       ├── bao-cao-giai-doan-5-pentest.docx   # Báo cáo Word GĐ 5 (Diễn tập tấn công)
-│       ├── phase-5-summary.md                 # Tóm tắt chi tiết 5 kịch bản diễn tập GĐ 5
+│   └── reports/                               # Báo cáo chuyên đề & báo cáo tiến độ tuần
+│       ├── Bao_cao_chuyen_de_PTTK_ATMMT.docx  # Báo cáo chuyên đề tổng hợp bản cuối cùng
 │       └── weekly/                            # Báo cáo tiến độ hàng tuần (Tuần 1 – Tuần 9)
 │
 ├── simulations/                               # Sơ đồ mô phỏng mạng (Cisco CML & Packet Tracer)
 │   ├── README.md                              # Hướng dẫn mở và kiểm thử sơ đồ mạng
-│   ├── eve-ng-gns3-topology.png               # Sơ đồ topo lab thực nghiệm CML (Router1, ASAv, Sw0/1/2, Cloud VM)
-│   ├── phase-1-2-topology.pkt                 # Sơ đồ topo thiết kế ban đầu (Packet Tracer)
-│   └── phase-3-configured-security.pkt        # Sơ đồ hoàn thiện cấu hình IP, Syslog & Port Security (Packet Tracer)
+│   ├── cml-topology.png                       # Sơ đồ topo lab thực nghiệm CML (Router1, ASAv, Sw0/1/2, Cloud VM)
+│   └── techcorp-enterprise.pkt                # Sơ đồ Packet Tracer bản hoàn thiện cuối cùng
 │
 ├── blueprints/                                # Bản vẽ thiết kế mặt bằng kỹ thuật & Rack U
 │   ├── README.md                              # Hướng dẫn xem bản vẽ tương tác
