@@ -32,6 +32,8 @@ Computer Network Safety Analysis and Design/
 │
 ├── simulations/                               # Sơ đồ mô phỏng mạng (Cisco CML & Packet Tracer)
 │   ├── README.md                              # Hướng dẫn mở và kiểm thử sơ đồ mạng
+│   ├── system-architecture.png                # Sơ đồ kiến trúc tổng thể NOC & SOC (PNG)
+│   ├── system-architecture.svg                # Sơ đồ kiến trúc tổng thể NOC & SOC (Vector SVG)
 │   ├── cml-topology.png                       # Sơ đồ topo lab thực nghiệm CML (Router1, ASAv, Sw0/1/2, Cloud VM)
 │   └── techcorp-enterprise.pkt                # Sơ đồ Packet Tracer bản hoàn thiện cuối cùng
 │
@@ -54,6 +56,14 @@ Computer Network Safety Analysis and Design/
 └── security-testing/                          # Kịch bản kiểm thử, diễn tập tấn công & nghiệm thu
     └── README.md                              # Hướng dẫn chạy kịch bản pentest & kiểm thử nghiệm thu
 ```
+
+---
+
+## 🏗️ SƠ ĐỒ KIẾN TRÚC TỔNG THỂ HỆ THỐNG (NOC & SOC)
+
+![Kiến trúc tổng thể hệ thống mạng an toàn, giám sát NOC và quản lý nhật ký SOC](simulations/system-architecture.png)
+
+*(Tệp vector gốc: [simulations/system-architecture.svg](simulations/system-architecture.svg))*
 
 ---
 
